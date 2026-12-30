@@ -5,8 +5,8 @@
 :root{color-scheme:light;--bg:#f4f6f5;--s:#fff;--ink:#17211d;--mut:#5b6863;--line:#dce2df;--soft:#edf1ef;--cre:#f47230;--mag:#257de0;--ber:#00b894;--act:#17211d;--acti:#fff;--neg:#b3261e}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#121614;--s:#1a1f1d;--ink:#eceff0;--mut:#a0aaa6;--line:#313936;--soft:#242b28;--cre:#e76624;--mag:#338ced;--ber:#00a888;--act:#eceff0;--acti:#17211d;--neg:#ff8a80}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
-main,header{max-width:1180px;margin:auto;padding:0 20px}header{padding-top:44px;padding-bottom:26px}
-h1{font-size:clamp(28px,4.4vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;max-width:26ch;text-wrap:balance}
+main,header{max-width:1180px;margin:auto;padding:0 20px}header{padding-top:18px;padding-bottom:14px}
+h1{font-size:clamp(21px,2.4vw,28px);line-height:1.2;letter-spacing:-.015em;margin:0 0 4px}header p{max-width:none;margin:0}
 h2{font-size:26px;letter-spacing:-.01em;line-height:1.2;margin:0 0 6px}h3{font-size:17px;margin:0 0 4px}
 p{margin:0 0 10px;max-width:70ch}.mut{color:var(--mut)}.sm{font-size:14px}section{margin:0 0 52px}a{color:inherit;text-underline-offset:3px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card,.box{background:var(--s);border:1px solid var(--line);border-radius:12px;padding:20px;min-width:0}
@@ -26,11 +26,10 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 .out{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}.out div b{display:block;font-size:27px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}.neg{color:var(--neg)}
 #tip{position:fixed;pointer-events:none;background:var(--act);color:var(--acti);font-size:13px;padding:6px 9px;border-radius:6px;opacity:0;z-index:9;max-width:240px}
 ul.m{padding-left:18px;max-width:75ch}ul.m li{margin-bottom:7px}footer{padding-bottom:50px}
-@media(max-width:900px){.cards,.g2,.sim{grid-template-columns:minmax(0,1fr)}.card h2{font-size:22px}}@media(max-width:480px){.out{grid-template-columns:1fr 1fr}.card,.box{padding:16px}header{padding-top:28px}}
+@media(max-width:900px){.cards,.g2,.sim{grid-template-columns:minmax(0,1fr)}.card h2{font-size:22px}}@media(max-width:480px){.out{grid-template-columns:1fr 1fr}.card,.box{padding:16px}header{padding-top:14px}}
 </style></head><body>
-<header><h1>Tres consumibles con inversión activa en Estados Unidos y su espacio en Perú</h1>
-<p>El orden sugerido es <strong>creatina en gomitas</strong>, <strong>glicinato de magnesio</strong> y <strong>berberina</strong>. Se revisaron 10 cuentas anunciantes y 10 precios de venta por producto.</p>
-<p class="mut sm">Preparado por Carlos Obando. Datos leídos el 30 de diciembre de 2026 en la Biblioteca de Anuncios de Meta, Google Trends y las tiendas.</p></header>
+<header><h1>Tres consumibles con inversión activa en EE. UU. y su espacio en Perú</h1>
+<p class="mut sm">10 cuentas y 10 precios por producto. Datos del 30 dic 2026: Biblioteca de Anuncios de Meta, Google Trends y tiendas. Por Carlos Obando.</p></header>
 <main><section class="cards" id="cards"></section>
 <section id="det"><h2>Detalle por producto</h2><p class="mut">Elige un producto para ver sus gráficas, sus cuentas y sus precios.</p><div class="tabs" id="tabs"></div>
 <div class="g2"><div class="box wide"><h3 id="h1"></h3><p class="mut sm" id="n1"></p><div id="c1"></div><p class="sm" id="t1" style="margin-top:12px"></p></div>
